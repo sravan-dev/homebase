@@ -1,0 +1,13 @@
+Options -Indexes
+php_value upload_max_filesize 10M
+php_value post_max_size 12M
+
+<Files "*.db">
+    Order Allow,Deny
+    Deny from all
+</Files>
+
+<Files "config.php">
+    Order Allow,Deny
+    Deny from all
+</Files>

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 120">
+  <rect width="160" height="120" fill="#FFEBEE"/>
+  <!-- Cable spool -->
+  <circle cx="80" cy="58" r="38" fill="none" stroke="#D32F2F" stroke-width="8"/>
+  <circle cx="80" cy="58" r="20" fill="none" stroke="#D32F2F" stroke-width="5"/>
+  <circle cx="80" cy="58" r="6" fill="#D32F2F"/>
+  <!-- Wound wire lines on spool -->
+  <circle cx="80" cy="58" r="30" fill="none" stroke="#B71C1C" stroke-width="3" stroke-dasharray="8 4"/>
+  <circle cx="80" cy="58" r="25" fill="none" stroke="#B71C1C" stroke-width="3" stroke-dasharray="6 3"/>
+  <!-- Wire end coming off spool -->
+  <path d="M118 58 C130 58 135 30 145 25" fill="none" stroke="#D32F2F" stroke-width="5" stroke-linecap="round"/>
+  <!-- Label -->
+  <text x="80" y="112" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#D32F2F" font-weight="bold">CABLES</text>
+</svg>

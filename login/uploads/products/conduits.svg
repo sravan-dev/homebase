@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 120">
+  <rect width="160" height="120" fill="#FFEBEE"/>
+  <!-- Straight conduit pipe (horizontal, centre) -->
+  <rect x="10" y="40" width="80" height="30" rx="7" fill="#D32F2F"/>
+  <rect x="18" y="48" width="64" height="14" rx="4" fill="#FFEBEE" opacity="0.4"/>
+  <!-- Elbow fitting -->
+  <path d="M88 40 Q112 40 112 64" stroke="#D32F2F" stroke-width="30" stroke-linecap="round" fill="none"/>
+  <path d="M88 40 Q112 40 112 64" stroke="#FFEBEE" stroke-width="14" stroke-linecap="round" fill="none" opacity="0.4"/>
+  <!-- Vertical pipe going down -->
+  <rect x="97" y="64" width="30" height="46" rx="7" fill="#D32F2F"/>
+  <rect x="105" y="72" width="14" height="30" rx="4" fill="#FFEBEE" opacity="0.4"/>
+  <!-- Junction box -->
+  <rect x="130" y="32" width="25" height="25" rx="4" fill="white" stroke="#D32F2F" stroke-width="3"/>
+  <circle cx="142" cy="44" r="6" fill="none" stroke="#D32F2F" stroke-width="3"/>
+  <!-- Label -->
+  <text x="80" y="116" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#D32F2F" font-weight="bold">CONDUITS</text>
+</svg>

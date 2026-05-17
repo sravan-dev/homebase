@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="400" viewBox="0 0 1200 400">
+  <defs>
+    <linearGradient id="bg3" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0d0d0d"/>
+      <stop offset="100%" style="stop-color:#1a0000"/>
+    </linearGradient>
+    <radialGradient id="glow3" cx="70%" cy="50%" r="50%">
+      <stop offset="0%" style="stop-color:#D32F2F30"/>
+      <stop offset="100%" style="stop-color:#00000000"/>
+    </radialGradient>
+    <linearGradient id="gold" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#FFD700"/>
+      <stop offset="100%" style="stop-color:#FFA000"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="400" fill="url(#bg3)"/>
+  <rect width="1200" height="400" fill="url(#glow3)"/>
+
+  <!-- Hex grid background -->
+  <g stroke="#ffffff06" stroke-width="1" fill="none">
+    <polygon points="100,40 130,20 160,40 160,80 130,100 100,80"/>
+    <polygon points="160,40 190,20 220,40 220,80 190,100 160,80"/>
+    <polygon points="220,40 250,20 280,40 280,80 250,100 220,80"/>
+    <polygon points="280,40 310,20 340,40 340,80 310,100 280,80"/>
+    <polygon points="100,120 130,100 160,120 160,160 130,180 100,160"/>
+    <polygon points="160,120 190,100 220,120 220,160 190,180 160,160"/>
+    <polygon points="70,200 100,180 130,200 130,240 100,260 70,240"/>
+    <polygon points="130,200 160,180 190,200 190,240 160,260 130,240"/>
+    <polygon points="190,200 220,180 250,200 250,240 220,260 190,240"/>
+    <polygon points="100,280 130,260 160,280 160,320 130,340 100,320"/>
+    <polygon points="160,280 190,260 220,280 220,320 190,340 160,320"/>
+    <polygon points="220,280 250,260 280,280 280,320 250,340 220,320"/>
+  </g>
+
+  <!-- Left: Sale badge -->
+  <circle cx="130" cy="130" r="90" fill="#D32F2F" opacity="0.15"/>
+  <circle cx="130" cy="130" r="70" fill="#D32F2F" opacity="0.2"/>
+  <text x="130" y="115" font-family="Arial" font-size="20" font-weight="bold" fill="white" text-anchor="middle">UP TO</text>
+  <text x="130" y="155" font-family="Arial" font-size="38" font-weight="bold" fill="#EF5350" text-anchor="middle">30%</text>
+  <text x="130" y="180" font-family="Arial" font-size="18" font-weight="bold" fill="white" text-anchor="middle">OFF</text>
+
+  <!-- Center content -->
+  <text x="600" y="110" font-family="Arial, sans-serif" font-size="16" fill="#EF5350" text-anchor="middle" letter-spacing="6">
+    HOMEBASE ELECTRICAL
+  </text>
+  <text x="600" y="175" font-family="Arial, sans-serif" font-size="56" font-weight="bold" fill="white" text-anchor="middle">
+    Lighting Sale
+  </text>
+
+  <!-- Stars -->
+  <text x="210" y="175" font-family="Arial" font-size="30" fill="#FFD700">★</text>
+  <text x="960" y="175" font-family="Arial" font-size="30" fill="#FFD700">★</text>
+
+  <text x="600" y="215" font-family="Arial, sans-serif" font-size="18" fill="#aaaaaa" text-anchor="middle">
+    LED Bulbs · Tube Lights · Downlights · Flood Lights
+  </text>
+
+  <!-- Divider line -->
+  <rect x="400" y="230" width="400" height="2" rx="1" fill="#D32F2F" opacity="0.6"/>
+
+  <!-- Product highlights -->
+  <g transform="translate(270,255)">
+    <!-- Item 1 -->
+    <rect x="0" y="0" width="155" height="80" rx="8" fill="#ffffff10"/>
+    <text x="78" y="28" font-family="Arial" font-size="13" fill="#EF5350" text-anchor="middle">💡 LED Bulb 9W</text>
+    <text x="78" y="50" font-family="Arial" font-size="20" font-weight="bold" fill="white" text-anchor="middle">RM 5.50</text>
+    <text x="78" y="68" font-family="Arial" font-size="11" fill="#aaa" text-anchor="middle">E27 · Warm/Cool</text>
+
+    <!-- Item 2 -->
+    <rect x="165" y="0" width="155" height="80" rx="8" fill="#ffffff10"/>
+    <text x="243" y="28" font-family="Arial" font-size="13" fill="#EF5350" text-anchor="middle">🔦 LED Tube 18W</text>
+    <text x="243" y="50" font-family="Arial" font-size="20" font-weight="bold" fill="white" text-anchor="middle">RM 12.00</text>
+    <text x="243" y="68" font-family="Arial" font-size="11" fill="#aaa" text-anchor="middle">4ft · Daylight</text>
+
+    <!-- Item 3 -->
+    <rect x="330" y="0" width="155" height="80" rx="8" fill="#ffffff10"/>
+    <text x="408" y="28" font-family="Arial" font-size="13" fill="#EF5350" text-anchor="middle">⬛ Downlight 12W</text>
+    <text x="408" y="50" font-family="Arial" font-size="20" font-weight="bold" fill="white" text-anchor="middle">RM 18.00</text>
+    <text x="408" y="68" font-family="Arial" font-size="11" fill="#aaa" text-anchor="middle">Round · Recessed</text>
+  </g>
+
+  <!-- Right: light burst -->
+  <g transform="translate(1000,60)" opacity="0.6">
+    <circle cx="100" cy="130" r="50" fill="#FFD700" opacity="0.15"/>
+    <circle cx="100" cy="130" r="30" fill="#FFD700" opacity="0.2"/>
+    <circle cx="100" cy="130" r="15" fill="#FFD700" opacity="0.5"/>
+    <g stroke="#FFD700" stroke-width="2" opacity="0.4">
+      <line x1="100" y1="60" x2="100" y2="30"/>
+      <line x1="100" y1="200" x2="100" y2="230"/>
+      <line x1="30" y1="130" x2="0" y2="130"/>
+      <line x1="170" y1="130" x2="200" y2="130"/>
+      <line x1="51" y1="81" x2="30" y2="60"/>
+      <line x1="149" y1="81" x2="170" y2="60"/>
+      <line x1="51" y1="179" x2="30" y2="200"/>
+      <line x1="149" y1="179" x2="170" y2="200"/>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="400" viewBox="0 0 1200 400">
+  <defs>
+    <linearGradient id="bg4" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#ffffff"/>
+      <stop offset="100%" style="stop-color:#f5f5f5"/>
+    </linearGradient>
+    <linearGradient id="red4" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#D32F2F"/>
+      <stop offset="100%" style="stop-color:#EF5350"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="400" fill="url(#bg4)"/>
+
+  <!-- Red left panel -->
+  <rect x="0" y="0" width="420" height="400" fill="url(#red4)"/>
+
+  <!-- Pattern on red -->
+  <g opacity="0.1" stroke="white" fill="none">
+    <circle cx="210" cy="200" r="180" stroke-width="2"/>
+    <circle cx="210" cy="200" r="140" stroke-width="1.5"/>
+    <circle cx="210" cy="200" r="100" stroke-width="1"/>
+  </g>
+
+  <!-- Left text -->
+  <text x="210" y="130" font-family="Arial" font-size="18" fill="white" text-anchor="middle" letter-spacing="4">HOMEBASE</text>
+  <text x="210" y="185" font-family="Arial" font-size="44" font-weight="bold" fill="white" text-anchor="middle">Safety</text>
+  <text x="210" y="235" font-family="Arial" font-size="44" font-weight="bold" fill="white" text-anchor="middle">First</text>
+  <rect x="90" y="250" width="240" height="3" rx="2" fill="white" opacity="0.5"/>
+  <text x="210" y="280" font-family="Arial" font-size="14" fill="#ffcccc" text-anchor="middle">Circuit Protection Solutions</text>
+  <rect x="100" y="305" width="220" height="44" rx="22" fill="white"/>
+  <text x="210" y="333" font-family="Arial" font-size="15" font-weight="bold" fill="#D32F2F" text-anchor="middle">Shop Protection →</text>
+
+  <!-- Right: product grid -->
+  <text x="650" y="60" font-family="Arial" font-size="14" fill="#999" text-anchor="middle" letter-spacing="3">FEATURED PRODUCTS</text>
+  <text x="650" y="100" font-family="Arial" font-size="32" font-weight="bold" fill="#1a1a1a" text-anchor="middle">Circuit Protection Range</text>
+  <rect x="440" y="112" width="420" height="3" rx="2" fill="#D32F2F" opacity="0.4"/>
+
+  <!-- Product cards -->
+  <!-- Card 1 -->
+  <rect x="450" y="130" width="170" height="120" rx="10" fill="white" stroke="#eeeeee" stroke-width="1.5"/>
+  <rect x="450" y="130" width="170" height="40" rx="10" fill="#D32F2F"/>
+  <rect x="450" y="150" width="170" height="20" fill="#D32F2F"/>
+  <text x="535" y="157" font-family="Arial" font-size="13" font-weight="bold" fill="white" text-anchor="middle">MCB Breakers</text>
+  <text x="535" y="195" font-family="Arial" font-size="11" fill="#666" text-anchor="middle">6A / 16A / 32A / 63A</text>
+  <text x="535" y="218" font-family="Arial" font-size="18" font-weight="bold" fill="#D32F2F" text-anchor="middle">from RM 9.00</text>
+  <text x="535" y="238" font-family="Arial" font-size="11" fill="#999" text-anchor="middle">Type B · 10kA</text>
+
+  <!-- Card 2 -->
+  <rect x="635" y="130" width="170" height="120" rx="10" fill="white" stroke="#eeeeee" stroke-width="1.5"/>
+  <rect x="635" y="130" width="170" height="40" rx="10" fill="#B71C1C"/>
+  <rect x="635" y="150" width="170" height="20" fill="#B71C1C"/>
+  <text x="720" y="157" font-family="Arial" font-size="13" font-weight="bold" fill="white" text-anchor="middle">RCCB / ELCB</text>
+  <text x="720" y="195" font-family="Arial" font-size="11" fill="#666" text-anchor="middle">30mA · 100mA</text>
+  <text x="720" y="218" font-family="Arial" font-size="18" font-weight="bold" fill="#D32F2F" text-anchor="middle">from RM 45.00</text>
+  <text x="720" y="238" font-family="Arial" font-size="11" fill="#999" text-anchor="middle">2-Pole · 4-Pole</text>
+
+  <!-- Card 3 -->
+  <rect x="820" y="130" width="170" height="120" rx="10" fill="white" stroke="#eeeeee" stroke-width="1.5"/>
+  <rect x="820" y="130" width="170" height="40" rx="10" fill="#7f0000"/>
+  <rect x="820" y="150" width="170" height="20" fill="#7f0000"/>
+  <text x="905" y="157" font-family="Arial" font-size="13" font-weight="bold" fill="white" text-anchor="middle">Consumer Unit</text>
+  <text x="905" y="195" font-family="Arial" font-size="11" fill="#666" text-anchor="middle">8-Way Complete Set</text>
+  <text x="905" y="218" font-family="Arial" font-size="18" font-weight="bold" fill="#D32F2F" text-anchor="middle">RM 185.00</text>
+  <text x="905" y="238" font-family="Arial" font-size="11" fill="#999" text-anchor="middle">incl. 1 RCCB</text>
+
+  <!-- Bottom features -->
+  <g transform="translate(440,275)">
+    <rect x="0" y="0" width="720" height="90" rx="10" fill="#fff5f5"/>
+    <text x="30" y="35" font-family="Arial" font-size="22" fill="#D32F2F">🛡️</text>
+    <text x="60" y="28" font-family="Arial" font-size="13" font-weight="bold" fill="#333">BS/IEC Certified</text>
+    <text x="60" y="46" font-family="Arial" font-size="11" fill="#777">Standards compliant</text>
+
+    <text x="220" y="35" font-family="Arial" font-size="22" fill="#D32F2F">⚡</text>
+    <text x="250" y="28" font-family="Arial" font-size="13" font-weight="bold" fill="#333">High Breaking Capacity</text>
+    <text x="250" y="46" font-family="Arial" font-size="11" fill="#777">Up to 10kA rated</text>
+
+    <text x="450" y="35" font-family="Arial" font-size="22" fill="#D32F2F">📦</text>
+    <text x="480" y="28" font-family="Arial" font-size="13" font-weight="bold" fill="#333">Ready Stock</text>
+    <text x="480" y="46" font-family="Arial" font-size="11" fill="#777">Same day collection</text>
+
+    <text x="360" y="75" font-family="Arial" font-size="12" fill="#D32F2F" text-anchor="middle">🏠 Homebase Electrical Shop — Your Safety Is Our Priority</text>
+  </g>
+</svg>

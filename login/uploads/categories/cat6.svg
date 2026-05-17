@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <rect width="100" height="100" fill="#D32F2F"/>
+  <!-- Horizontal pipe (outer) -->
+  <rect x="5" y="34" width="56" height="24" rx="5" fill="white"/>
+  <!-- Horizontal pipe (inner hollow) -->
+  <rect x="13" y="41" width="40" height="10" rx="3" fill="#D32F2F"/>
+  <!-- Elbow bend using wide stroke -->
+  <path d="M56 34 Q72 34 72 50" stroke="white" stroke-width="24" stroke-linecap="round" fill="none"/>
+  <path d="M56 34 Q72 34 72 50" stroke="#D32F2F" stroke-width="10" stroke-linecap="round" fill="none"/>
+  <!-- Vertical pipe (outer) -->
+  <rect x="60" y="50" width="24" height="46" rx="5" fill="white"/>
+  <!-- Vertical pipe (inner hollow) -->
+  <rect x="67" y="58" width="10" height="32" rx="3" fill="#D32F2F"/>
+</svg>

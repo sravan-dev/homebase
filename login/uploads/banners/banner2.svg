@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="400" viewBox="0 0 1200 400">
+  <defs>
+    <linearGradient id="bg2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#D32F2F"/>
+      <stop offset="50%" style="stop-color:#B71C1C"/>
+      <stop offset="100%" style="stop-color:#7f0000"/>
+    </linearGradient>
+    <linearGradient id="shine" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#ffffff20"/>
+      <stop offset="100%" style="stop-color:#ffffff00"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="400" fill="url(#bg2)"/>
+  <rect width="1200" height="200" fill="url(#shine)"/>
+
+  <!-- Diagonal stripe pattern -->
+  <g opacity="0.08" stroke="white" stroke-width="30" fill="none">
+    <line x1="-50" y1="500" x2="200" y2="-50"/>
+    <line x1="100" y1="500" x2="350" y2="-50"/>
+    <line x1="250" y1="500" x2="500" y2="-50"/>
+    <line x1="400" y1="500" x2="650" y2="-50"/>
+    <line x1="550" y1="500" x2="800" y2="-50"/>
+    <line x1="700" y1="500" x2="950" y2="-50"/>
+    <line x1="850" y1="500" x2="1100" y2="-50"/>
+    <line x1="1000" y1="500" x2="1250" y2="-50"/>
+  </g>
+
+  <!-- White card/panel -->
+  <rect x="60" y="60" width="500" height="280" rx="12" fill="white" opacity="0.12"/>
+
+  <!-- Badge -->
+  <rect x="80" y="85" width="130" height="32" rx="16" fill="white"/>
+  <text x="145" y="107" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#D32F2F" text-anchor="middle">⚡ NEW STOCK</text>
+
+  <!-- Main heading -->
+  <text x="80" y="165" font-family="Arial, sans-serif" font-size="48" font-weight="bold" fill="white">
+    Premium Wiring
+  </text>
+  <text x="80" y="220" font-family="Arial, sans-serif" font-size="48" font-weight="bold" fill="white">
+    &amp; Cables
+  </text>
+
+  <text x="80" y="260" font-family="Arial, sans-serif" font-size="17" fill="#ffcccc">
+    PVC · Armoured · Flexible · Coaxial
+  </text>
+
+  <!-- Price tag -->
+  <text x="80" y="300" font-family="Arial, sans-serif" font-size="14" fill="#ffdddd">
+    Starting from
+  </text>
+  <text x="170" y="300" font-family="Arial, sans-serif" font-size="22" font-weight="bold" fill="white">
+    RM 4.50 / roll
+  </text>
+
+  <!-- Button -->
+  <rect x="80" y="315" width="150" height="44" rx="22" fill="white"/>
+  <text x="155" y="343" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#D32F2F" text-anchor="middle">View Products</text>
+
+  <!-- Right side: cable coil illustration -->
+  <g transform="translate(750,50)">
+    <circle cx="200" cy="180" r="130" fill="none" stroke="white" stroke-width="25" opacity="0.15"/>
+    <circle cx="200" cy="180" r="100" fill="none" stroke="white" stroke-width="20" opacity="0.2"/>
+    <circle cx="200" cy="180" r="70" fill="none" stroke="white" stroke-width="15" opacity="0.25"/>
+    <circle cx="200" cy="180" r="40" fill="white" opacity="0.1"/>
+    <!-- Cable end -->
+    <rect x="315" y="60" width="40" height="15" rx="7" fill="white" opacity="0.6"/>
+    <rect x="325" y="75" width="20" height="30" fill="white" opacity="0.5"/>
+  </g>
+
+  <!-- Specs row -->
+  <g transform="translate(660,290)">
+    <rect x="0" y="0" width="500" height="70" rx="8" fill="#00000030"/>
+    <text x="30" y="30" font-family="Arial" font-size="13" fill="#ffcccc">✓ BS Approved</text>
+    <text x="160" y="30" font-family="Arial" font-size="13" fill="#ffcccc">✓ Copper Core</text>
+    <text x="290" y="30" font-family="Arial" font-size="13" fill="#ffcccc">✓ PVC Insulated</text>
+    <text x="30" y="52" font-family="Arial" font-size="13" fill="#ffcccc">✓ 1.5mm – 10mm²</text>
+    <text x="160" y="52" font-family="Arial" font-size="13" fill="#ffcccc">✓ 100m rolls</text>
+    <text x="290" y="52" font-family="Arial" font-size="13" fill="#ffcccc">✓ In stock now</text>
+  </g>
+</svg>
