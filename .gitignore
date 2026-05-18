@@ -48,3 +48,11 @@ app.*.map.json
 /login/db/*.db
 /login/db/*.db-wal
 /login/db/*.db-shm
+
+# Play Store binaries
+playstore/*.apk
+playstore/generate_assets.py
+
+# Keystores everywhere
+**/*.jks
+**/*.keystore

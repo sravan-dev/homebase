@@ -60,10 +60,19 @@ class _RegisterScreenState extends State<RegisterScreen> {
             key: _formKey,
             child: Column(
               children: [
-                const Text('Create Account',
-                    style: TextStyle(fontSize: 24, fontWeight: FontWeight.bold)),
-                const SizedBox(height: 8),
-                const Text('Join Homebase today', style: TextStyle(color: AppTheme.textGrey)),
+                Image.asset(
+                  'assets/images/logo.png',
+                  width: 100,
+                  height: 100,
+                ),
+                const SizedBox(height: 16),
+                const Text('Homebase',
+                    style: TextStyle(
+                        fontSize: 28,
+                        fontWeight: FontWeight.bold,
+                        color: AppTheme.primaryRed)),
+                const Text('Electrical Shop',
+                    style: TextStyle(fontSize: 14, color: AppTheme.textGrey)),
                 const SizedBox(height: 32),
                 Card(
                   child: Padding(

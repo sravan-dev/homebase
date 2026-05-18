@@ -26,16 +26,29 @@ class HomeScreen extends StatefulWidget {
 
 class _HomeScreenState extends State<HomeScreen> {
   final _api = ApiService();
+  final _scrollCtrl = ScrollController();
   List<BannerModel> _banners = [];
   List<Category> _categories = [];
   List<Product> _featured = [];
   bool _loading = true;
   final _searchCtrl = TextEditingController();
 
+  void _goHome() {
+    _scrollCtrl.animateTo(0,
+        duration: const Duration(milliseconds: 400), curve: Curves.easeOut);
+  }
+
   @override
   void initState() {
     super.initState();
     _load();
+  }
+
+  @override
+  void dispose() {
+    _scrollCtrl.dispose();
+    _searchCtrl.dispose();
+    super.dispose();
   }
 
   Future<void> _load() async {
@@ -64,13 +77,16 @@ class _HomeScreenState extends State<HomeScreen> {
       appBar: AppBar(
         centerTitle: false,
         titleSpacing: 16,
-        title: Container(
-          padding: const EdgeInsets.all(4),
-          decoration: const BoxDecoration(
-            color: Colors.white,
-            shape: BoxShape.circle,
+        title: GestureDetector(
+          onTap: _goHome,
+          child: Container(
+            padding: const EdgeInsets.all(4),
+            decoration: const BoxDecoration(
+              color: Colors.white,
+              shape: BoxShape.circle,
+            ),
+            child: Image.asset('assets/images/logo.png', height: 34),
           ),
-          child: Image.asset('assets/images/logo.png', height: 34),
         ),
         actions: [
           IconButton(
@@ -100,7 +116,9 @@ class _HomeScreenState extends State<HomeScreen> {
               color: AppTheme.primaryRed,
               onRefresh: _load,
               child: SingleChildScrollView(
+                controller: _scrollCtrl,
                 physics: const AlwaysScrollableScrollPhysics(),
+                padding: const EdgeInsets.only(bottom: 100),
                 child: Column(
                   crossAxisAlignment: CrossAxisAlignment.start,
                   children: [

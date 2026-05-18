@@ -2,9 +2,9 @@ import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 import 'package:url_launcher/url_launcher.dart';
 import '../config/theme.dart';
-import '../config/api_config.dart';
 import '../providers/cart_provider.dart';
 import '../providers/auth_provider.dart';
+import '../providers/settings_provider.dart';
 import '../services/api_service.dart';
 import 'login_screen.dart';
 
@@ -12,16 +12,41 @@ class CartScreen extends StatelessWidget {
   const CartScreen({super.key});
 
   Future<void> _orderViaWhatsApp(BuildContext context, CartProvider cart) async {
-    final message = cart.toWhatsAppMessage('Homebase Electrical Shop');
-    final encoded = Uri.encodeComponent(message);
-    final url = 'https://wa.me/${ApiConfig.whatsappNumber}?text=$encoded';
-    final uri = Uri.parse(url);
-    if (await canLaunchUrl(uri)) {
-      await launchUrl(uri, mode: LaunchMode.externalApplication);
-    } else {
+    final settings = context.read<SettingsProvider>();
+    final message  = cart.toWhatsAppMessage(settings.appName);
+    final encoded  = Uri.encodeComponent(message);
+    final phone    = settings.whatsappNumber;
+
+    if (phone.isEmpty) {
       ScaffoldMessenger.of(context).showSnackBar(
-        const SnackBar(content: Text('Could not open WhatsApp'), backgroundColor: Colors.red),
+        const SnackBar(
+          content: Text('WhatsApp number not configured in admin settings'),
+          backgroundColor: Colors.red,
+        ),
       );
+      return;
+    }
+
+    // Try native WhatsApp scheme first (no browser redirect)
+    final nativeUri = Uri.parse('whatsapp://send?phone=$phone&text=$encoded');
+    final webUri    = Uri.parse('https://wa.me/$phone?text=$encoded');
+
+    try {
+      if (await canLaunchUrl(nativeUri)) {
+        await launchUrl(nativeUri, mode: LaunchMode.externalApplication);
+      } else {
+        await launchUrl(webUri, mode: LaunchMode.externalApplication);
+      }
+    } catch (_) {
+      if (context.mounted) {
+        ScaffoldMessenger.of(context).showSnackBar(
+          const SnackBar(
+            content: Text('WhatsApp not installed. Opening web instead…'),
+            backgroundColor: Colors.orange,
+          ),
+        );
+        await launchUrl(webUri, mode: LaunchMode.externalApplication);
+      }
     }
   }
 

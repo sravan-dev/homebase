@@ -3,7 +3,8 @@ import 'package:provider/provider.dart';
 import 'config/theme.dart';
 import 'providers/auth_provider.dart';
 import 'providers/cart_provider.dart';
-import 'screens/home_screen.dart';
+import 'providers/settings_provider.dart';
+import 'screens/main_screen.dart';
 import 'screens/login_screen.dart';
 
 void main() async {
@@ -20,6 +21,7 @@ class HomebaseApp extends StatelessWidget {
       providers: [
         ChangeNotifierProvider(create: (_) => AuthProvider()..init()),
         ChangeNotifierProvider(create: (_) => CartProvider()),
+        ChangeNotifierProvider(create: (_) => SettingsProvider()..init()),
       ],
       child: MaterialApp(
         title: 'Homebase',
@@ -63,7 +65,7 @@ class AppRoot extends StatelessWidget {
 
     // If logged in or guest → home; else → login
     if (auth.hasAccess) {
-      return const HomeScreen();
+      return const MainScreen();
     }
     return const LoginScreen();
   }

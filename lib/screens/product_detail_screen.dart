@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:cached_network_image/cached_network_image.dart';
+import 'package:flutter_svg/flutter_svg.dart';
 import 'package:provider/provider.dart';
 import '../config/theme.dart';
 import '../config/api_config.dart';
@@ -51,14 +52,22 @@ class _ProductDetailScreenState extends State<ProductDetailScreen> {
               color: Colors.white,
               width: double.infinity,
               child: p.image != null
-                  ? CachedNetworkImage(
-                      imageUrl: '${ApiConfig.uploadsUrl}/products/${p.image}',
-                      fit: BoxFit.contain,
-                      placeholder: (_, __) =>
-                          const Center(child: CircularProgressIndicator(color: AppTheme.primaryRed)),
-                      errorWidget: (_, __, ___) =>
-                          const Icon(Icons.electrical_services, size: 80, color: AppTheme.primaryRed),
-                    )
+                  ? (p.image!.toLowerCase().endsWith('.svg')
+                      ? SvgPicture.network(
+                          '${ApiConfig.uploadsUrl}/products/${p.image}',
+                          fit: BoxFit.contain,
+                          width: double.infinity,
+                          placeholderBuilder: (_) => const Center(
+                              child: CircularProgressIndicator(color: AppTheme.primaryRed)),
+                        )
+                      : CachedNetworkImage(
+                          imageUrl: '${ApiConfig.uploadsUrl}/products/${p.image}',
+                          fit: BoxFit.contain,
+                          placeholder: (_, __) => const Center(
+                              child: CircularProgressIndicator(color: AppTheme.primaryRed)),
+                          errorWidget: (_, __, ___) =>
+                              const Icon(Icons.electrical_services, size: 80, color: AppTheme.primaryRed),
+                        ))
                   : const Icon(Icons.electrical_services, size: 80, color: AppTheme.primaryRed),
             ),
 
